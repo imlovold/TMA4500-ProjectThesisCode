@@ -1,0 +1,16 @@
+\begin{tabular}{lccccc}
+    \toprule
+     & Model 1 & Model 2 & Model 3 & Model 4 & Model 5 \\
+     & CIR & Mixture & Mixture & Hamilton & Hamilton, $K = 3$ \\
+     &  &  & + priors & + priors & rounding + priors \\
+    \midrule
+    $\sigma$ (single regime) & $0.0325$ & -- & -- & -- & -- \\
+    $\sigma$ (quiet) & -- & -- & -- & -- & $0.0054$ \\
+    $\sigma$ (calm) & -- & $0.0175$ & $0.0175$ & $0.0173$ & $0.0195$ \\
+    $\sigma$ (volatile) & -- & $0.0859$ & $0.0860$ & $0.0768$ & $0.0850$ \\
+    $\pi_{\text{vol}}$ & -- & $0.106$ & $0.106$ & $0.135$ & $0.104$ \\
+    Durations (days) & -- & -- & -- & $36 / 5.6$ & $17 / 28 / 5.3$ \\
+    \midrule
+    $k$ & 3 & 7 & 7 & 8 & 15 \\
+    \bottomrule
+\end{tabular}

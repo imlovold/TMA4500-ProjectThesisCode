@@ -1,0 +1,64 @@
+{
+ "name": "M4_noprior",
+ "sample": "full",
+ "K": 2,
+ "likelihood": "density",
+ "weights": "hamilton",
+ "names": [
+  "kappa_1",
+  "kappa_2",
+  "theta_1",
+  "theta_2",
+  "sigma_1",
+  "sigma_2",
+  "p_12",
+  "p_21"
+ ],
+ "psi": [
+  4.8122236620980346e-17,
+  0.7318895104558804,
+  22326481135929.062,
+  0.01072163794317486,
+  0.017320763549477144,
+  0.0768509289107464,
+  0.027854203425689825,
+  0.17936396652928832
+ ],
+ "se": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "QL": 48490.89864746548,
+ "QL_pen": 48490.89864746548,
+ "condition_number": 2.8434580708997456e+32,
+ "k": 8,
+ "seconds": 40.1,
+ "se_stay": [
+  0.0,
+  0.0
+ ],
+ "fixed": [],
+ "key": {
+  "version": 1,
+  "model": "M4_noprior",
+  "N": 6950,
+  "data_sha1": "b7af24e27926",
+  "n_starts": 100,
+  "seed": 2012,
+  "dt": 0.003968253968253968,
+  "half_life": [
+   0.25,
+   30.0
+  ],
+  "theta_range": [
+   0.001,
+   0.1
+  ]
+ }
+}
